@@ -56,4 +56,4 @@ Log in to MRS Manager, press **F12** to open Developer Tools, select the **Secur
 .. |image1| image:: /_static/images/en-us_image_0000002772366042.png
 .. |image2| image:: /_static/images/en-us_image_0000002801766049.png
 .. |image3| image:: /_static/images/en-us_image_0000002801766113.png
-.. |image4| image:: /_static/images/en-us_image_0000002801606657.png
+.. |image4| image:: /_static/images/en-us_image_0000002824555415.png
