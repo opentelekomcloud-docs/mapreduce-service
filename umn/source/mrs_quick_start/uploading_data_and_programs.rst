@@ -12,6 +12,21 @@ Background
 
 MRS clusters process data from OBS or HDFS. OBS provides customers with the data storage capabilities that are massive, secure, reliable, and cost-effective. MRS can directly process data in OBS. You can browse, manage, and use data on the web page of the management console and OBS Client.
 
+Prerequisites
+-------------
+
+When an MRS cluster accesses an OBS file system, the cluster uses its bound IAM agency to automatically obtain temporary AK/SK for OBS access. Before you import or export OBS files, complete the following configurations:
+
+#. Log in to the MRS console, and click the target cluster name in the cluster list to open the cluster details page.
+
+#. On the **Dashboard** tab, click **Select Agency** next to **Agency**, select the created agency, and bind it to the cluster.
+
+   You can directly select the preset agency **MRS_ECS_DEFAULT_AGENCY**, which has OBS access permissions by default.
+
+   If no agency is available, create a custom agency on the IAM console, grant it OBS-related permissions, and bind it to the MRS cluster. For details, see :ref:`Configuring a Storage-Compute Decoupled Cluster (Agency) <mrs_01_0768>`.
+
+If no agency is bound to the cluster or the bound agency lacks sufficient permissions, importing data from or exporting data to OBS fails because the temporary access key cannot be obtained.
+
 Importing Data
 --------------
 
